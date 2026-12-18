@@ -1,0 +1,9 @@
+{
+  "name": "topology-viewer-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/topology-viewer-e2e/src",
+  "implicitDependencies": ["topology-viewer"],
+  "// targets": "to see all targets run: nx show project topology-viewer-e2e --web",
+  "targets": {}
+}
