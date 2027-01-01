@@ -85,18 +85,12 @@
     },
     "serve-static": {
       "continuous": true,
-      "readyWhen": {
-        "signal": true
-      },
       "dependsOn": [
         "build"
       ],
-      "executor": "@nx/web:file-server",
+      "executor": "nx:run-commands",
       "options": {
-        "buildTarget": "topology-viewer:build",
-        "port": 4200,
-        "staticFilePath": "dist/apps/topology-viewer/browser",
-        "spa": true
+        "command": "PORT=4200 node dist/apps/topology-viewer/server/server.mjs"
       }
     }
   }
