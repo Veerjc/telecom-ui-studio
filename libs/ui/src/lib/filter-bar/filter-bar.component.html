@@ -1,0 +1,29 @@
+<div class="filter-bar" role="search" aria-label="Topology Filters">
+    <input type="search" class="filter-search" placeholder="Search nodes..." aria-label="Search nodes"
+        [value]="searchQuery()" (input)="onSearchChanged($event.target.value)">
+
+
+    @if(availableNodeTypes().length>0){
+    <div class="filter-group" role="group" aria-label="Node types">
+        @for(nodeType of availableNodeTypes(); track nodeType){
+        <button type="button" class="filter-chip" [class.is-active]="selectedNodeTypes().includes(nodeType)"
+            [attr.aria-pressed]="selectedNodeTypes().includes(nodeType)"
+            (click)="onToggleNodeType(nodeType)">{{nodeType}}
+        </button>
+        }
+    </div>
+    }
+
+    <div class="filter-group" role="group" aria-label="Link states">
+        @for(state of linkStateOptions;track state){
+        <button type="button" class="filter-chip" [attr.data-state]="state"
+            [class.is-active]="selectedLinkStates().includes(state)"
+            [attr.aria-pressed]="selectedLinkStates().includes(state)" (click)="onToggleLinkState(state)">{{state}}
+        </button>
+        }
+    </div>
+
+    <button type="button" class="filter-reset" (click)="onReset()">
+        Reset
+    </button>
+</div>

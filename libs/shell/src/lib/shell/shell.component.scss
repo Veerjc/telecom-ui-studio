@@ -1,0 +1,43 @@
+.app-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: var(--topology-surface-elevated, #f8fafc);
+    color: var(--topology-text-primary, #0f172a);
+}
+
+.shell-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--topology-spacing-md, 12px) var(--topology-spacing-lg, 16px);
+    background: var(--topology-surface-bg, #ffffff);
+    border-bottom: 1px solid var(--topology-border-subtle, #e2e8f0);
+}
+
+.shell-brand {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.nav-link {
+    color: var(--topology-text-secondary, #475569);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: var(--topology-radius-sm, 4px);
+}
+
+.nav-link.is-active {
+    color: var(--topology-accent, #2563eb);
+    background: var(--topology-accent-subtle, #eff6ff);
+}
+
+.nav-link:focus-visible {
+    outline: 2px solid var(--topology-focus-ring, #3b82f6);
+    outline-offset: 2px;
+}
+
+.shell-main {
+    flex: 1;
+}

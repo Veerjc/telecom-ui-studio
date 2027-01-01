@@ -4,11 +4,16 @@
   "projectType": "application",
   "prefix": "app",
   "sourceRoot": "apps/topology-viewer/src",
-  "tags": [],
+  "tags": [
+    "type:app",
+    "scope:app"
+  ],
   "targets": {
     "build": {
       "executor": "@angular/build:application",
-      "outputs": ["{options.outputPath}"],
+      "outputs": [
+        "{options.outputPath}"
+      ],
       "defaultConfiguration": "production",
       "options": {
         "outputPath": "dist/apps/topology-viewer",
@@ -21,7 +26,9 @@
             "input": "apps/topology-viewer/public"
           }
         ],
-        "styles": ["apps/topology-viewer/src/styles.scss"],
+        "styles": [
+          "apps/topology-viewer/src/styles.scss"
+        ],
         "server": "apps/topology-viewer/src/main.server.ts",
         "ssr": {
           "entry": "apps/topology-viewer/src/server.ts"
@@ -81,7 +88,9 @@
       "readyWhen": {
         "signal": true
       },
-      "dependsOn": ["build"],
+      "dependsOn": [
+        "build"
+      ],
       "executor": "@nx/web:file-server",
       "options": {
         "buildTarget": "topology-viewer:build",

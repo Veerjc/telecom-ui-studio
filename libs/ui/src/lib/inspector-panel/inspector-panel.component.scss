@@ -1,0 +1,94 @@
+.inspector-panel {
+    background: var(--topology-surface-bg, #ffffff);
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-md, 8px);
+    box-shadow: var(--topology-shadow-md, 0 4px 12px rgb(15 23 42 / 0.12));
+    color: var(--topology-text-primary, #0f172a);
+    padding: var(--topology-spacing-lg, 16px);
+}
+
+.inspector-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--topology-spacing-sm, 8px);
+    margin-bottom: var(--topology-spacing-md, 12px);
+}
+
+.inspector-title {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.inspector-type {
+    color: var(--topology-text-secondary, #475569);
+    font-size: 0.85rem;
+}
+
+.inspector-close {
+    background: transparent;
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-sm, 4px);
+    cursor: pointer;
+    padding: 2px 8px;
+}
+
+.inspector-close:focus-visible,
+.edge-item:focus-visible {
+    outline: 2px solid var(--topology-focus-ring, #3b82f6);
+    outline-offset: 2px;
+}
+
+.inspector-meta {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--topology-spacing-xs, 4px) var(--topology-spacing-md, 12px);
+    margin: 0 0 var(--topology-spacing-md, 12px);
+}
+
+.inspector-meta dt {
+    color: var(--topology-text-muted, #64748b);
+}
+
+.inspector-edges ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--topology-spacing-xs, 4px);
+}
+
+.edge-item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--topology-surface-elevated, #f8fafc);
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-sm, 4px);
+    cursor: pointer;
+    padding: var(--topology-spacing-sm, 8px);
+}
+
+.state-badge {
+    border-radius: var(--topology-radius-sm, 4px);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 6px;
+}
+
+.state-badge[data-state='active'] {
+    background: var(--topology-state-active-bg, #dcfce7);
+    color: var(--topology-state-active, #16a34a);
+}
+
+.state-badge[data-state='degraded'] {
+    background: var(--topology-state-degraded-bg, #fef3c7);
+    color: var(--topology-state-degraded, #d97706);
+}
+
+.state-badge[data-state='offline'] {
+    background: var(--topology-state-offline-bg, #fee2e2);
+    color: var(--topology-state-offline, #dc2626);
+}

@@ -1,0 +1,48 @@
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--topology-spacing-sm, 8px);
+    background: var(--topology-surface-bg, #ffffff);
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-md, 8px);
+    padding: var(--topology-spacing-sm, 8px) var(--topology-spacing-md, 12px);
+}
+
+.filter-search {
+    border: 1px solid var(--topology-border-strong, #cbd5e1);
+    border-radius: var(--topology-radius-sm, 4px);
+    color: var(--topology-text-primary, #0f172a);
+    padding: 6px 10px;
+}
+
+.filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--topology-spacing-xs, 4px);
+}
+
+.filter-chip,
+.filter-reset {
+    background: var(--topology-surface-elevated, #f8fafc);
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-sm, 4px);
+    color: var(--topology-text-secondary, #475569);
+    cursor: pointer;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+}
+
+.filter-chip.is-active {
+    background: var(--topology-accent-subtle, #eff6ff);
+    border-color: var(--topology-accent, #2563eb);
+    color: var(--topology-accent, #2563eb);
+    font-weight: 600;
+}
+
+.filter-search:focus-visible,
+.filter-chip:focus-visible,
+.filter-reset:focus-visible {
+    outline: 2px solid var(--topology-focus-ring, #3b82f6);
+    outline-offset: 2px;
+}

@@ -1,0 +1,30 @@
+<section class="topology-viewer" aria-label="Network Topology Viewer">
+    @if (filters$ | async; as currentFilters) {
+    <lib-filter-bar [searchQuery]="currentFilters.searchQuery" [availableNodeTypes]="availableNodeTypes()"
+        [selectedNodeTypes]="currentFilters.nodeTypes" [selectedLinkStates]="currentFilters.linkStates"
+        (searchChanged)="onSearchChanged($event)" (nodeTypesChanged)="onNodeTypesChanged($event)"
+        (linkstateChanged)="onLinkStatesChanged($event)" (resetRequested)="onResetFilters()" />
+    }
+
+    <div class="topology-workspace">
+        <div class="topology-canvas" role="region" aria-label="Topology graph">
+            <ul class="node-list">
+                @for (node of filteredNodes(); track node.id) {
+                <li>
+                    <button type="button" class="node-card" [class.is-selected]="selectedNode()?.id === node.id"
+                        (click)="onSelectNode(node.id)" (mouseenter)="onNodeMouseEnter($event, node)"
+                        (mouseleave)="onNodeMouseLeave()">
+                        <strong>{{ node.label }}</strong>
+                        <span>{{ node.type }}</span>
+                    </button>
+                </li>
+                }
+            </ul>
+        </div>
+
+        <lib-inspector-panel [node]="selectedNode()" [connectedEdges]="connectedEdges()"
+            (closed)="onCloseInspector()" />
+    </div>
+
+    <lib-tooltip [title]="hoveredTitle()" [subtitle]="hoveredSubtitle()" [linkState]="hoveredLinkState()" />
+</section>

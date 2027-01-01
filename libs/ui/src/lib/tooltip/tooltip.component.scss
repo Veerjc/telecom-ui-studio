@@ -1,0 +1,46 @@
+.topology-tooltip {
+    position: fixed;
+    z-index: 1000;
+    pointer-events: none;
+    background: var(--topology-surface-overlay, #0f172a);
+    color: var(--topology-text-on-overlay, #f8fafc);
+    border-radius: var(--topology-radius-sm, 4px);
+    box-shadow: var(--topology-shadow-md, 0 4px 12px rgb(15 23 42 / 0.12));
+    padding: var(--topology-spacing-xs, 4px) var(--topology-spacing-sm, 8px);
+    font-size: 0.8rem;
+    max-width: 240px;
+}
+
+.tooltip-header {
+    display: flex;
+    align-items: center;
+    gap: var(--topology-spacing-xs, 4px);
+}
+
+.tooltip-subtitle {
+    color: var(--topology-border-strong, #cbd5e1);
+    font-size: 0.75rem;
+    margin-top: 2px;
+}
+
+.tooltip-badge {
+    border-radius: var(--topology-radius-sm, 4px);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 1px 5px;
+}
+
+.tooltip-badge[data-state='active'] {
+    background: var(--topology-state-active-bg, #dcfce7);
+    color: var(--topology-state-active, #16a34a);
+}
+
+.tooltip-badge[data-state='degraded'] {
+    background: var(--topology-state-degraded-bg, #fef3c7);
+    color: var(--topology-state-degraded, #d97706);
+}
+
+.tooltip-badge[data-state='offline'] {
+    background: var(--topology-state-offline-bg, #fee2e2);
+    color: var(--topology-state-offline, #dc2626);
+}

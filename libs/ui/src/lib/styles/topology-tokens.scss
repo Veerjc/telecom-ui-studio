@@ -1,0 +1,36 @@
+:root {
+    /* Surfaces & Borders */
+    --topology-surface-bg: #ffffff;
+    --topology-surface-elevated: #f8fafc;
+    --topology-surface-overlay: #0f172a;
+    --topology-border-subtle: #e2e8f0;
+    --topology-border-strong: #cbd5e1;
+
+    /* Typography */
+    --topology-text-primary: #0f172a;
+    --topology-text-secondary: #475569;
+    --topology-text-muted: #64748b;
+    --topology-text-on-overlay: #f8fafc;
+
+    /* Interactive & Focus */
+    --topology-accent: #2563eb;
+    --topology-accent-subtle: #eff6ff;
+    --topology-focus-ring: #3b82f6;
+
+    /* Semantic LinkState Tokens */
+    --topology-state-active: #16a34a;
+    --topology-state-active-bg: #dcfce7;
+    --topology-state-degraded: #d97706;
+    --topology-state-degraded-bg: #fef3c7;
+    --topology-state-offline: #dc2626;
+    --topology-state-offline-bg: #fee2e2;
+
+    /* Spacing, Radius & Elevation */
+    --topology-radius-sm: 4px;
+    --topology-radius-md: 8px;
+    --topology-shadow-md: 0 4px 12px rgb(15 23 42 / 0.12);
+    --topology-spacing-xs: 4px;
+    --topology-spacing-sm: 8px;
+    --topology-spacing-md: 12px;
+    --topology-spacing-lg: 16px;
+}

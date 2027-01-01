@@ -1,0 +1,13 @@
+@if (visible() && title()) {
+<div class="topology-tooltip" role="tooltip" [style.left.px]="coords().x" [style.top.px]="coords().y">
+    <div class="tooltip-header">
+        <strong class="tooltip-title">{{ title() }}</strong>
+        @if (linkState(); as state) {
+        <span class="tooltip-badge" [attr.data-state]="state">{{ state }}</span>
+        }
+    </div>
+    @if (subtitle()) {
+    <div class="tooltip-subtitle">{{ subtitle() }}</div>
+    }
+</div>
+}

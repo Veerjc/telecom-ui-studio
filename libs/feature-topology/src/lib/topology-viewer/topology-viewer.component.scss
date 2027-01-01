@@ -1,0 +1,51 @@
+.topology-viewer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--topology-spacing-md, 12px);
+    padding: var(--topology-spacing-lg, 16px);
+}
+
+.topology-workspace {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: var(--topology-spacing-md, 12px);
+    align-items: start;
+}
+
+.topology-canvas {
+    background: var(--topology-surface-elevated, #f8fafc);
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-md, 8px);
+    min-height: 360px;
+    padding: var(--topology-spacing-md, 12px);
+}
+
+.node-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--topology-spacing-sm, 8px);
+}
+
+.node-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: var(--topology-surface-bg, #ffffff);
+    border: 1px solid var(--topology-border-subtle, #e2e8f0);
+    border-radius: var(--topology-radius-sm, 4px);
+    cursor: pointer;
+    padding: var(--topology-spacing-sm, 8px) var(--topology-spacing-md, 12px);
+}
+
+.node-card.is-selected {
+    border-color: var(--topology-accent, #2563eb);
+    background: var(--topology-accent-subtle, #eff6ff);
+}
+
+.node-card:focus-visible {
+    outline: 2px solid var(--topology-focus-ring, #3b82f6);
+    outline-offset: 2px;
+}

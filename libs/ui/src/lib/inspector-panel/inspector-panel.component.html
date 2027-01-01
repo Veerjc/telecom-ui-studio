@@ -1,0 +1,45 @@
+@if(node(); as currentNode){
+<aside class="inspector-panel" role="region" [attr.aria-label]="'Inspector for '+ currentNode.label">
+
+    <header class="inspector-header">
+        <div>
+            <h3 class="inspector-title">{{ currentNode.label}} </h3>
+            <span class="inspector-type"> {{currentNode.type}} </span>
+        </div>
+        <button type="button" class="inspector-close" aria-label="Close inspector" (click)="onClose()">
+            x
+        </button>
+    </header>
+
+    <dl class="inspector-meta">
+        <dt>Id</dt>
+        <dd>{{ currentNode.id}}</dd>
+        <dt>
+            Position
+        </dt>
+        <dd>
+            ({{currentNode.position.x}}, {{currentNode.position.y}})
+        </dd>
+    </dl>
+
+    @if(connectedEdges().length > 0){
+    <section class="inspector-edges" aria-label="Connected links"></section>
+    <h4>Connected Links ({{connectedEdges().length}})</h4>
+    <ul>
+        @for (edge of connectedEdges(); track edge.id){
+        <li>
+            <button type="button" class="edge-item" (click)="onSelectEdge(edge.id)">
+
+                <span>{{edge.label}}</span>
+                <span class="state-badge" [attr.data-state="edge.state.type" ]>
+                    {{edge.state.type}}
+                </span>
+
+            </button>
+        </li>
+        }
+    </ul>
+    }
+
+</aside>
+}

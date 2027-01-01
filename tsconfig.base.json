@@ -10,11 +10,35 @@
     "importHelpers": true,
     "target": "es2015",
     "module": "esnext",
-    "lib": ["es2020", "dom"],
+    "lib": [
+      "es2020",
+      "dom"
+    ],
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
-    "strict": false,
-    "paths": {}
+    "paths": {
+      "@telecom-ui-studio/shared-types": [
+        "./shared-types/src/index.ts"
+      ],
+      "@telecom-ui-studio/core": [
+        "./libs/core/src/index.ts"
+      ],
+      "@telecom-ui-studio/feature-topology": [
+        "./libs/feature-topology/src/index.ts"
+      ],
+      "@telecom-ui-studio/ui": [
+        "./libs/ui/src/index.ts"
+      ],
+      "@telecom-ui-studio/shell": [
+        "./libs/shell/src/index.ts"
+      ]
+    }
   },
-  "exclude": ["node_modules", "tmp"]
+  "exclude": [
+    "node_modules",
+    "tmp"
+  ]
 }

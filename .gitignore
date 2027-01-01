@@ -47,3 +47,10 @@ Thumbs.db
 .angular
 
 __screenshots__/
+vitest.config.*.timestamp*
+.vitest
+
+# Local planning & phase docs (never commit/push)
+phase*.md
+phase-*-steps.md
+project-info-details.md
