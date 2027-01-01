@@ -8,6 +8,7 @@ export default defineConfig(() => ({
   },
   test: {
     name: 'shared-types',
+    passWithNoTests: true,
     watch: false,
     globals: true,
     environment: 'node',

@@ -2,9 +2,9 @@ import { Injectable } from "@angular/core";
 import { TopologyEdge, TopologyNode } from '@telecom-ui-studio/shared-types';
 import { BehaviorSubject, distinctUntilChanged, map, Observable, shareReplay } from "rxjs";
 
-import { topologyReducer } from "./topology-state.reducer";
 import { TopologyAction } from "./topology-state.actions";
 import { INITIAL_TOPOLOGY_STATE, TopologyFilters, TopologyState } from "./topology-state.model";
+import { topologyReducer } from "./topology-state.reducer";
 
 @Injectable({
     providedIn: 'root'

@@ -1,8 +1,8 @@
 import type { TopologyEdge, TopologyNode } from '@telecom-ui-studio/shared-types';
 import { describe, expect, it } from 'vitest';
 
-import { topologyReducer } from './topology-state.reducer';
 import { INITIAL_TOPOLOGY_STATE } from './topology-state.model';
+import { topologyReducer } from './topology-state.reducer';
 
 const NODE_A: TopologyNode = {
     id: 'node-a',
