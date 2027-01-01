@@ -54,3 +54,4 @@ vitest.config.*.timestamp*
 phase*.md
 phase-*-steps.md
 project-info-details.md
+pending-list.md
